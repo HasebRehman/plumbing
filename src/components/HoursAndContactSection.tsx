@@ -18,7 +18,7 @@ export default function HoursAndContactSection() {
   return (
     <section id="hours-contact" className="py-24 bg-[#0A0D12] relative border-t border-white/5">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
+
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-16">
           <span className="inline-block text-xs font-semibold text-[#FF6B00] uppercase tracking-widest px-3 py-1 rounded-full bg-[#FF6B00]/10 border border-[#FF6B00]/20 mb-3">
@@ -33,7 +33,7 @@ export default function HoursAndContactSection() {
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
-          
+
           {/* Contact Details Card */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
@@ -52,7 +52,7 @@ export default function HoursAndContactSection() {
 
               <div className="space-y-5 mb-8">
                 {/* Email */}
-                <div className="p-4 rounded-2xl bg-white/5 border border-white/5 flex items-center gap-4 hover:border-[#FF6B00]/40 transition-colors">
+                <div className="p-4 rounded-2xl bg-white/5 dark:bg-slate-900/5 border border-white/5 flex items-center gap-4 hover:border-[#FF6B00]/40 transition-colors">
                   <div className="p-3 rounded-xl bg-[#FF6B00]/15 text-[#FF6B00]">
                     <Mail className="w-5 h-5" />
                   </div>
@@ -70,7 +70,7 @@ export default function HoursAndContactSection() {
                 </div>
 
                 {/* Phone */}
-                <div className="p-4 rounded-2xl bg-white/5 border border-white/5 flex items-center gap-4 hover:border-[#FF6B00]/40 transition-colors">
+                <div className="p-4 rounded-2xl bg-white/5 dark:bg-slate-900/5 border border-white/5 flex items-center gap-4 hover:border-[#FF6B00]/40 transition-colors">
                   <div className="p-3 rounded-xl bg-[#FF6B00]/15 text-[#FF6B00]">
                     <Phone className="w-5 h-5" />
                   </div>
@@ -132,10 +132,10 @@ export default function HoursAndContactSection() {
                 {hoursList.map((item, idx) => (
                   <div
                     key={item.day}
-                    className="flex items-center justify-between py-2.5 px-4 rounded-xl bg-white/[0.03] border border-white/5 text-xs sm:text-sm"
+                    className="flex items-center justify-between py-2.5 px-4 rounded-xl bg-white dark:bg-slate-900/[0.03] border border-white/5 text-xs sm:text-sm"
                   >
                     <span className="font-semibold text-slate-200">{item.day}</span>
-                    <span className="font-mono text-xs font-bold text-[#FF6B00]">
+                    <span className="font-sans tabular-nums text-xs font-bold text-[#FF6B00]">
                       {item.hours}
                     </span>
                   </div>

@@ -1,31 +1,16 @@
-# dependencies
-/node_modules
-/.pnpm
-/.yarn
-
-# next.js
-/.next/
-/out/
-
-# production
-/build
-
-# debug
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# local env files
-.env*.local
-
-# vercel
-.vercel
-
-# typescript
+node_modules/
+.next/
+out/
+build/
+.tmp/
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.log
 *.tsbuildinfo
 next-env.d.ts
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
-config.bat
-.gitignore
+.DS_Store
+Thumbs.db

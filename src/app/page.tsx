@@ -16,7 +16,7 @@ export default function Home() {
   const [isBookingOpen, setIsBookingOpen] = useState(false);
 
   return (
-    <div className="min-h-screen bg-[#F8FAFC] text-slate-900 flex flex-col selection:bg-[#FF6B00] selection:text-white">
+    <div className="min-h-screen bg-[#F8FAFC] dark:bg-[#0B1120] text-slate-900 dark:text-slate-100 flex flex-col selection:bg-[#FF6B00] selection:text-white">
       {/* Main Navbar */}
       <Navbar onOpenBooking={() => setIsBookingOpen(true)} />
 

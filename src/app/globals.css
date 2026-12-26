@@ -2,6 +2,24 @@
 @tailwind components;
 @tailwind utilities;
 
+.nav-link,
+.font-outfit {
+  font-family: var(--font-outfit), Arial, sans-serif;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .image-lightbox[open] { animation: lightbox-enter 180ms ease-out; }
+  .image-lightbox[open]::backdrop { animation: lightbox-backdrop 180ms ease-out; }
+}
+@keyframes lightbox-enter {
+  from { opacity: 0; transform: translateY(8px) scale(.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes lightbox-backdrop {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
 /* Lenis smooth scrolling CSS reset */
 html.lenis, html.lenis body {
   height: auto;
@@ -27,12 +45,19 @@ html.lenis, html.lenis body {
   :root {
     --background: 248 250 252;
     --foreground: 15 23 42;
+    color-scheme: light;
+  }
+
+  :root.dark {
+    --background: 11 17 32;
+    --foreground: 241 245 249;
+    color-scheme: dark;
   }
 
   /* Crisp Light Luxury background theme */
   html, body {
-    background-color: #F8FAFC;
-    color: #0F172A;
+    background-color: rgb(var(--background));
+    color: rgb(var(--foreground));
     overflow-x: hidden;
     font-feature-settings: "cv02", "cv03", "cv04", "cv11";
     -ms-overflow-style: none; /* IE & Edge */
@@ -49,6 +74,29 @@ html.lenis, html.lenis body {
   }
 }
 
+/* Only animate the palette while switching; preserve existing motion effects. */
+@media (prefers-reduced-motion: no-preference) {
+  html.theme-changing *,
+  html.theme-changing *::before,
+  html.theme-changing *::after {
+    transition: background-color 280ms ease, color 280ms ease,
+      border-color 280ms ease, box-shadow 280ms ease !important;
+  }
+  html.theme-changing .theme-toggle svg {
+    transition: opacity 220ms ease, transform 280ms ease !important;
+  }
+}
+
+.theme-toggle { transition: color 200ms, background-color 200ms, border-color 200ms, transform 200ms; }
+.theme-toggle svg { transition: opacity 220ms ease, transform 280ms ease; }
+.theme-sun { opacity: 1; transform: rotate(0) scale(1); }
+.theme-moon { opacity: 0; transform: rotate(60deg) scale(.6); }
+.dark .theme-sun { opacity: 0; transform: rotate(-60deg) scale(.6); }
+.dark .theme-moon { opacity: 1; transform: rotate(0) scale(1); }
+@media (prefers-reduced-motion: reduce) {
+  .theme-toggle, .theme-toggle svg { transition: none; }
+}
+
 @layer utilities {
   .orange-gradient-text {
     @apply bg-clip-text text-transparent bg-gradient-to-r from-[#FF6B00] via-[#E05A00] to-[#FF8533];
@@ -56,6 +104,7 @@ html.lenis, html.lenis body {
 
   .glass-panel {
     @apply bg-white/90 backdrop-blur-xl border border-slate-200/80 shadow-xl shadow-slate-200/50;
+    @apply dark:bg-slate-900/90 dark:border-slate-700/80 dark:shadow-black/20;
   }
 
   .glass-panel-dark {

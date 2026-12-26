@@ -90,25 +90,25 @@ export default function TestimonialsSection() {
   };
 
   return (
-    <section id="testimonials" className="py-8 sm:py-10 lg:py-24 bg-white relative overflow-hidden border-t border-slate-200">
+    <section id="testimonials" className="py-8 sm:py-10 lg:py-24 bg-white dark:bg-slate-900 relative overflow-hidden border-t border-slate-200 dark:border-slate-700">
       {/* Ambient Orange Radial Glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#FF6B00]/5 rounded-full blur-[170px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
+
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-6 sm:mb-8 lg:mb-14">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight mb-3 sm:mb-4">
-            Trusted By Homeowners <span className="orange-gradient-text">Across NC</span>
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 dark:text-slate-100 tracking-tight leading-tight mb-3 sm:mb-4">
+            Trusted By Homeowners <span className="orange-gradient-text block">Across NC</span>
           </h2>
-          <p className="text-slate-600 text-sm sm:text-base font-normal">
+          <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base font-normal">
             Read what our clients say about our master plumbing craftsmanship and bilingual service.
           </p>
         </div>
 
         {/* Directional Interactive Review Carousel */}
         <div className="relative py-2 min-h-[300px]">
-          
+
           {/* Main Cards Grid with Directional Slide Motion */}
           <AnimatePresence mode="wait" custom={direction} initial={false}>
             <motion.div
@@ -124,7 +124,7 @@ export default function TestimonialsSection() {
               {visibleReviews.map((rev, idx) => (
                 <div
                   key={`${rev.name}-${idx}`}
-                  className={`rounded-3xl bg-white p-6 sm:p-8 border border-slate-200/90 shadow-[0_20px_50px_rgba(15,23,42,0.14)] hover:border-[#FF6B00]/50 transition-all duration-300 flex-col justify-between relative ${
+                  className={`rounded-3xl bg-white dark:bg-slate-900 p-6 sm:p-8 border border-slate-200/90 dark:border-slate-700/90 shadow-[0_20px_50px_rgba(15,23,42,0.14)] hover:border-[#FF6B00]/50 transition-all duration-300 flex-col justify-between relative ${
                     idx === 0
                       ? "flex"
                       : idx === 1
@@ -144,18 +144,18 @@ export default function TestimonialsSection() {
                     </div>
 
                     {/* Review Text */}
-                    <p className="text-xs sm:text-sm text-slate-700 leading-relaxed italic mb-6 font-normal">
+                    <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed italic mb-6 font-normal">
                       "{rev.review}"
                     </p>
                   </div>
 
                   {/* Reviewer Details */}
-                  <div className="pt-4 border-t border-slate-100 flex items-center justify-between">
+                  <div className="pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
                     <div>
-                      <h4 className="text-sm font-bold text-slate-900">{rev.name}</h4>
-                      <p className="text-[11px] text-slate-500 font-semibold">{rev.location}</p>
+                      <h4 className="text-sm font-bold text-slate-900 dark:text-slate-100">{rev.name}</h4>
+                      <p className="text-[11px] text-slate-500 dark:text-slate-400 font-semibold">{rev.location}</p>
                     </div>
-                    <span className="text-[10px] font-bold text-emerald-600 flex items-center gap-1">
+                    <span className="text-[10px] font-bold text-emerald-600 dark:text-emerald-400 flex items-center gap-1">
                       <ShieldCheck className="w-3.5 h-3.5" />
                       Verified
                     </span>
@@ -170,7 +170,7 @@ export default function TestimonialsSection() {
             <button
               onClick={handlePrev}
               aria-label="Previous Review (Left to Right)"
-              className="p-3 rounded-full bg-white border border-slate-200 shadow-md text-slate-700 hover:text-[#FF6B00] hover:border-[#FF6B00]/50 active:scale-95 transition-all"
+              className="p-3 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-md text-slate-700 dark:text-slate-300 hover:text-[#FF6B00] hover:border-[#FF6B00]/50 active:scale-95 transition-all"
             >
               <ChevronLeft className="w-5 h-5" />
             </button>
@@ -192,7 +192,7 @@ export default function TestimonialsSection() {
             <button
               onClick={handleNext}
               aria-label="Next Review (Right to Left)"
-              className="p-3 rounded-full bg-white border border-slate-200 shadow-md text-slate-700 hover:text-[#FF6B00] hover:border-[#FF6B00]/50 active:scale-95 transition-all"
+              className="p-3 rounded-full bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-md text-slate-700 dark:text-slate-300 hover:text-[#FF6B00] hover:border-[#FF6B00]/50 active:scale-95 transition-all"
             >
               <ChevronRight className="w-5 h-5" />
             </button>

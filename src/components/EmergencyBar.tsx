@@ -7,7 +7,7 @@ export default function EmergencyBar() {
   return (
     <div className="bg-[#080B0F] border-b border-white/5 text-xs py-2.5 px-4 text-slate-400">
       <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
-        
+
         <div className="flex items-center gap-6">
           <span className="inline-flex items-center gap-2 font-medium text-[#FF6B00]">
             <span className="relative flex h-2 w-2">
