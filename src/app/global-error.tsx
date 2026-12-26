@@ -1,6 +1,8 @@
 "use client";
 
 import React from "react";
+import { outfit } from "@/lib/fonts";
+import "./globals.css";
 
 export default function GlobalError({
   error,
@@ -10,8 +12,8 @@ export default function GlobalError({
   reset: () => void;
 }) {
   return (
-    <html lang="en">
-      <body className="bg-[#0A0D12] text-white min-h-screen flex flex-col items-center justify-center p-4">
+    <html lang="en" className={outfit.variable}>
+      <body className="font-sans bg-[#0A0D12] text-white min-h-screen flex flex-col items-center justify-center p-4">
         <h2 className="text-2xl font-bold mb-4">A critical error occurred</h2>
         <button
           onClick={() => reset()}

@@ -61,7 +61,7 @@ export default function ServicesSection({ onOpenBooking }: ServicesSectionProps)
   return (
     <section id="services" className="py-24 bg-[#0A0D12] relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
+
         {/* Section Title */}
         <div className="text-center max-w-2xl mx-auto mb-16">
           <span className="inline-block text-xs font-semibold text-[#FF6B00] uppercase tracking-widest px-3 py-1 rounded-full bg-[#FF6B00]/10 border border-[#FF6B00]/20 mb-3">
@@ -84,7 +84,7 @@ export default function ServicesSection({ onOpenBooking }: ServicesSectionProps)
           className="mb-14 rounded-3xl p-8 sm:p-12 glass-panel border border-[#FF6B00]/30 relative overflow-hidden bg-gradient-to-r from-[#12161F] via-[#161B26] to-[#12161F]"
         >
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            
+
             <div className="lg:col-span-7">
               <span className="inline-block text-xs font-bold text-[#FF6B00] uppercase tracking-wider mb-3">
                 Featured Specialty
@@ -106,7 +106,7 @@ export default function ServicesSection({ onOpenBooking }: ServicesSectionProps)
                 </button>
                 <a
                   href="tel:704-347-9674"
-                  className="px-6 py-3.5 rounded-xl bg-white/5 border border-white/10 hover:border-[#FF6B00]/50 text-slate-200 text-xs font-semibold transition-all"
+                  className="px-6 py-3.5 rounded-xl bg-white/5 dark:bg-slate-900/5 border border-white/10 hover:border-[#FF6B00]/50 text-slate-200 text-xs font-semibold transition-all"
                 >
                   Call Plumber: 704-347-9674
                 </a>
@@ -173,7 +173,7 @@ export default function ServicesSection({ onOpenBooking }: ServicesSectionProps)
 
                 <button
                   onClick={onOpenBooking}
-                  className="w-full py-2.5 rounded-xl bg-white/5 hover:bg-[#FF6B00] text-slate-300 hover:text-white border border-white/10 text-xs font-semibold transition-all flex items-center justify-center gap-2"
+                  className="w-full py-2.5 rounded-xl bg-white/5 dark:bg-slate-900/5 hover:bg-[#FF6B00] text-slate-300 hover:text-white border border-white/10 text-xs font-semibold transition-all flex items-center justify-center gap-2"
                 >
                   Request Service
                   <ArrowRight className="w-3.5 h-3.5" />
